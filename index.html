@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow"><meta name="description" content="Diseño gráfico, identidad y producción visual de Diego Acuña.">
+<title>Diego Acuña — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast"><a class="wordmark" href="?" aria-label="Diego Acuña, inicio">diego<span>acúña</span><i></i></a><nav><a href="#trabajos">Trabajos</a><a href="#perfil">Perfil</a><a href="#contacto">Contacto</a></nav></header>
+<main>
+<section class="intro" id="perfil">
+<div><p class="eyebrow">DISEÑO GRÁFICO · CÓRDOBA, ARGENTINA</p><p class="vacancy" id="vacancy-badge" hidden></p><h1>Diseño que<br><span>toma forma.</span></h1><p class="intro-text">Identidad, imagen y producción gráfica. De la idea al detalle, del papel al espacio y a lo digital.</p><div class="identity"><strong>Diego Roberto Acuña</strong><span>Diseñador gráfico · 14 años de trayectoria en Casa de Moneda</span></div></div>
+<div class="feature"><button class="feature-art" id="featured" type="button"></button><div class="feature-caption"><span>CASO DESTACADO</span><strong id="feature-title"></strong></div></div>
+</section>
+<section class="portfolio" id="trabajos">
+<div class="section-head"><div><p class="eyebrow">PORTFOLIO / SELECCIÓN</p><h2>Trabajos seleccionados</h2></div><div class="tools"><button class="small" id="customize" type="button">Personalizar enlace</button><button class="small solid" id="copy" type="button">Copiar enlace</button></div></div>
+<p class="section-intro" id="section-intro">Explorá los proyectos por especialidad. Cambia el orden, no la selección completa.</p>
+<div class="filters" id="filters" role="group" aria-label="Prioridad de los trabajos"></div>
+<div class="editor" id="editor" hidden><div class="editor-top"><div><h3>Orden para esta vacante</h3><p>Mové cualquier trabajo; el enlace guarda esta selección sin modificar el portfolio general.</p></div><button class="small" id="close-editor" type="button">Cerrar</button></div><label class="vacancy-field">Vacante o puesto (opcional)<input id="vacancy-name" type="text" maxlength="100" placeholder="Ej. Diseñador gráfico editorial"></label><div id="editor-list"></div><div class="editor-actions"><button class="small" id="reset" type="button">Restablecer orden</button><button class="small solid" id="copy-custom" type="button">Copiar enlace personalizado</button></div></div>
+<div class="result-meta"><span id="mode-label"></span><span id="count"></span></div>
+<div id="grid" class="grid"></div><div class="more-wrap" id="more-wrap" hidden><button class="small solid" id="more" type="button">Ver todos los proyectos</button></div>
+</section>
+<section class="contact" id="contacto"><div><p class="eyebrow">HABLEMOS</p><h2>Hagamos algo<br>con sentido.</h2></div><div><p>Diseño editorial, identidad, vectorización, comunicación visual y proyectos digitales.</p><a href="mailto:diegorobacu@gmail.com" class="contact-link">diegorobacu@gmail.com</a><a class="contact-link" href="https://www.behance.net/diegorobacu" target="_blank" rel="noopener noreferrer">Behance</a></div></section>
+</main>
+<footer><span>Diego Acuña — Portfolio</span><span>2026 · Portfolio profesional</span></footer>
+<dialog id="detail"><div class="dialog-bar"><button class="small" id="back" type="button">Cerrar proyecto</button><span id="detail-progress"></span></div><article><p class="eyebrow" id="detail-category"></p><h2 id="detail-title"></h2><p id="detail-description"></p><div id="gallery"></div></article><div class="dialog-bottom"><button class="small" id="previous" type="button">Proyecto anterior</button><button class="small solid" id="next" type="button">Siguiente proyecto</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="projects.js"></script><script src="app.js"></script>
+</body></html>
