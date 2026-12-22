@@ -18,7 +18,6 @@ function render(){
  $('vacancy-badge').hidden=!recruiter;
  if(recruiter){$('vacancy-badge').textContent='Selección para: '+(vacancy|| (mode==='general'?'Diseñador gráfico':presets[mode].label));$('section-intro').textContent='Una selección de trabajos relevantes para esta vacante. Explorá el resto del portfolio cuando quieras.'}
  $('more-wrap').hidden=showAll||order.length<=6;
- const p=byId.get(order[0]);$('featured').innerHTML=`<img src="${asset(p.cover,'thumb')}" alt="${p.title}"><span class="feature-badge">Ver proyecto</span>`;$('featured').onclick=()=>openProject(p.id);$('feature-title').textContent=p.title;
  $('filters').innerHTML=Object.entries(presets).map(([id,p])=>`<button type="button" data-mode="${id}" class="filter ${id===mode&&!custom.length?'active':''}" aria-pressed="${id===mode&&!custom.length}">${p.label}</button>`).join('')+(custom.length?'<button class="filter active" aria-pressed="true" type="button" disabled>Orden personalizado</button>':'');
  $('filters').querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;custom=[];order=expand(presets[mode].ids);updateURL();render()});
  $('mode-label').textContent=custom.length?'Selección personalizada':mode==='general'?'Portfolio completo':`Prioridad: ${presets[mode].label}`;

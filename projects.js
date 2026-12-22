@@ -1,5 +1,5 @@
 const projects = [
- {id:'patria',title:'Tenemos Patria',category:'Comunicación institucional',pages:[2,3,4],cover:3,desc:'Diseño gráfico expositivo para la muestra de Casa de Moneda en el Centro Cultural Kirchner. Billetes, figuras históricas y aplicaciones en sala.'},
+ {id:'patria',title:'Casa de Moneda · Tenemos Patria',category:'Comunicación institucional',pages:[2,3,4],cover:3,desc:'Diseño gráfico expositivo para la muestra de Casa de Moneda en el Centro Cultural Kirchner. Billetes, figuras históricas y aplicaciones en sala.'},
  {id:'iga',title:'Editorial IGA',category:'Diseño editorial',pages:[10],cover:10,desc:'Reedición de siete cubiertas con especial atención a la fidelidad gráfica, la composición y la legibilidad.'},
  {id:'gfx',title:'GFX',category:'Vectorización e identidad',pages:[12],cover:12,desc:'Logotipo de estética steampunk para un evento de cultura geek, con engranajes y recursos de maquinaria.'},
  {id:'tita',title:'Tita Scala',category:'Cartelería y vectorización',pages:[17,18,19,20,21],cover:17,desc:'Del diseño original en blanco y negro al cartel calado en metal. Aplicaciones e instalación realizadas por el fabricante.'},

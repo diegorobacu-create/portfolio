@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="t d">
+<title id="t">Portfolio Diego Acuña</title>
+<desc id="d">Composición geométrica abstracta en verde petróleo, crema y verde claro.</desc>
+<rect width="560" height="360" fill="#172923"/>
+<g fill="none" stroke="#bad3c7" opacity=".17">
+<path d="M28 56H532M28 304H532M28 180H532M156 56V304M280 56V304M404 56V304"/>
+<circle cx="280" cy="180" r="124"/>
+</g>
+<g>
+<path d="M156 56h124a124 124 0 0 1 0 248H156z" fill="#edf2ed"/>
+<path d="M156 180h124v124H156z" fill="#176354"/>
+<path d="M280 56h124v248H280z" fill="#85ae9d"/>
+<path d="M280 56h124v124a124 124 0 0 1-124-124z" fill="#edf2ed"/>
+<path d="M280 180a124 124 0 0 0 124 124V180z" fill="#176354"/>
+<circle cx="280" cy="180" r="45" fill="#172923"/>
+<path d="M280 135a45 45 0 1 1 0 90z" fill="#e4be87"/>
+</g>
+<g fill="#edf2ed" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" letter-spacing="2.2">
+<text x="28" y="35">PORTFOLIO</text><text x="532" y="35" text-anchor="end">2026</text>
+<text x="28" y="335">DIEGO ACUÑA</text><text x="532" y="335" text-anchor="end" font-weight="normal" letter-spacing="1">DISEÑO GRÁFICO</text>
+</g>
+</svg>
